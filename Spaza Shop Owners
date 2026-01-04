@@ -1,0 +1,760 @@
+<!DOCTYPE! html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<head>
+
+    </head>
+
+    <h1 style="text-align: center;">Spaza Shop Owners </h1>
+
+
+      <h2> Business Directory </h2>
+
+      <div class="search-container">
+        <input type="text" id="search" placeholder="Search for a business...">
+        <button onclick="searchBusiness()">Search</button>
+    </div>
+
+<div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Tuckshop</h3>
+        <pre>
+    4556 block f2 
+    new eersterust 
+    hammanskraal 
+
+    Kagiso molautsi     
+    redirileoffice63@gmail.com 
+    
+    <a href="redirileoffice63@gmail.com ">redirileoffice63@gmail.com </a>
+    0672051677
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Blackburn internet cafe</h3>
+        <pre>
+    Blackburn village 
+    Mount edgecombe 
+    Durban 4300
+            
+    Kwanele Msizazwe
+    <a href="kwanelemsizazwe@gmail.com">kwanelemsizazwe@gmail.com</a>
+    073 742 0946
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Lee Ice Cubes </h3>
+        <pre>
+     10165Bz Ndlazi street 
+     Mamelodi East 
+     Gauteng 
+     
+            
+     Lindiwe Masango
+     <a href="mailto:info@leeicecubes.co.za">info@leeicecubes.co.za</a>
+     060 349 9016
+        </pre>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Vhathu Phanda Centre</h3>
+        <pre>
+     A045 Tshikwatamba Street
+     Amanda Park
+     Leeuwfontein 
+     0186
+            
+     Boitumelo Mashakeng 
+
+     <a href="mailto:vhathuphandacommunityforum@gmail.com ">vhathuphandacommunityforum@gmail.com </a>
+     065 709 8425
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Ghost Food </h3>
+        <pre>
+    127 cnr Tsamaya and kgomo str
+            
+     Martin Mokalapa 
+     <a href="mailto:mrmokalapa1@gmail.com ">mrmokalapa1@gmail.com </a>
+     060 818 6065
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Carols Laundromat</h3>
+        <pre>
+    43 Eighth Street 
+    Fochville
+    Gauteng
+            
+    Xolile Carol Simelane
+
+    <a href="mailto:carolxsim@gmail.com">carolxsim@gmail.com</a>
+    081 563 5899
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Pepita Barbershop</h3>
+        <pre>
+    280 Mazisi Kunene Avenue
+    Glenwood
+    Durban 
+    4001
+            
+    Sthokozile H Cele 
+    <a href="mailto:sthokozilecc@gmail.com">sthokozilecc@gmail.com</a>
+    073 233 4444
+    </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Maoly Tuckshop</h3>
+        <pre>
+    Nt 0609 Newtown  
+    Mamelodi east 
+    0122
+
+    Makalang Olvin Sebopela
+    <a href="mailto:makalangolvin@gmail.com">makalangolvin@gmail.com</a>
+    072 952 3010
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Sphamandla Jefrey Majubane</h3>
+        <pre>
+    6010 Moeletsi crescent 
+    Nellmapius ext 2 
+            
+    Constance kubheka
+    <a href="mailto:fitmuntuza@gmail.com">fitmuntuza@gmail.com</a>
+    079 667 1249
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Chaff pozzie joint </h3>
+        <pre>
+    6010 Moeletsi Crescent
+    Nellmapius ext 2
+    Pretoria 012w
+            
+    Michael khubeka 
+    <a href="mailto:mn.khubeka@gmail.com">mn.khubeka@gmail.com</a>
+    065 938 6155
+    </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Azwingabali Serving Enterprise </h3>
+        <pre>
+ 
+    1028 block f 
+    Thohoyandou 
+    Limpopo 
+            
+    Jerrita Tsipa 
+    <a href="mailto:Azwingabali.sa@gmail.com ">Azwingabali.sa@gmail.com </a>
+    0713888067 
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="KOTAHUB _RSA">
+        <h3>KOTAHUB _RSA</h3>
+        <pre>
+    4556 block f2 
+    New eersterust 
+    Hammanskraal 
+            
+    Kagiso molautsi
+    <a href="mailto:redirileoffice63@gmail.com ">redirileoffice63@gmail.com </a>
+    067 205 1677
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Banderas cafe ">
+        <h3>Banderas cafe </h3>
+        <pre>
+    51 Thulare 
+    Attridgeville 
+    Pretoria
+    Gauteng 
+            
+    Lehlogonolo Sibanyoni
+    <a href="mailto:lssibanyoni@gmail.com">lssibanyoni@gmail.com</a>
+    074 686 0753
+    </pre>
+ 
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Sarona's Kitchen </h3>
+        <pre>
+    65 Sehloho street
+    Atteridgeville 
+    Pretoria West
+            
+    Seipei Mashishi 
+    <a href="mailto:Smashishi50@gmail.com ">Smashishi50@gmail.com</a>
+    064 641 6965
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Makhetha</h3>
+        <pre>
+    Lot 453
+    Cornubia 
+    Veluram 
+    4339
+            
+    Magdaline
+    <a href="mailto:mmsisonke1@gmail.com ">mmsisonke1@gmail.com</a>
+    082 475 4739 
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>African Accent</h3>
+        <pre>
+    134 Mopholi Street
+    Mngadi section
+    Katlehong
+            
+    Bongani Mabuza
+    <a href="mailto:mabuza.bongani@gmail.com">mabuza.bongani@gmail.com</a>
+    072 517 0829
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="African Accent ( Buyafuthi)">
+        <h3>African Accent ( Buyafuthi)</h3>
+        <pre>
+    32 Mtuyedwa street
+    Mngadi section
+    Katlehong
+            
+    Bongani Mabuza
+    <a href="mailto:mabuza.bongani@gmail.com">mabuza.bongani@gmail.com</a>
+    072 517 0829
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="African Accent (Nhlapo)">
+        <h3>African Accent (Nhlapo)</h3>
+        <pre>
+    863 Baduza street
+    Nhlapo section
+    Katlehong 
+
+    Bongani Mabuza
+    <a href="mailto:info@abdultrader.co.za">info@abdultraders.co.za</a>
+    072 517 0829
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Zwoluga ">
+        <h3>Zwoluga </h3>
+        <pre>
+    0952 vuwani 
+    Limpopo 
+            
+    Murudi  Grace 
+    <a href="mailto:murudiportunia@gmail.com ">murudiportunia@gmail.com</a>
+    0725217709 /092 019 6451
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="MAPITSANE LIQUER RESTAURANT AND CAFE ">
+        <h3>MAPITSANE LIQUER RESTAURANT AND CAFE </h3>
+        <pre>
+    Sekhukhune
+            
+    Mapitsane Erasmus
+    <a href="mailto:mapitsaneerasmusmaila@gmail.com">mapitsaneerasmusmaila@gmail.com</a>
+    072 536 9727
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Abdul Traders">
+        <h3>Ghost Food</h3>
+        <pre>
+ 212 Pixle Road 
+     Wes Park EXT 
+     Pretoria West 
+     0183
+            
+     bohlalemogomane.bgm@gmail.code 
+
+     <a href="mailto:info@abdultrader.co.za">info@abdultraders.co.za</a>
+     012 344 8496
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Shop">
+        <h3>Shop</h3>
+        <pre>
+    AE 14 tau road 
+    Ashdown 
+
+    Siyabonga Zulu 
+    <a href="mailto:sihlegezin@gmail.com">sihlegezin@gmail.com</a>
+    062 445 8066
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Savemore">
+        <h3>Savemore</h3>
+        <pre>
+    Northcroft Drive
+    Phoenix
+    4068
+            
+    deveshneep@gmail.com
+    <a href="mailto:deveshneep@gmail.com">deveshneep@gmail.com</a>
+    081 515 1998
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Patrick’s Stote ">
+        <h3>Patrick’s Stote </h3>
+        <pre>
+    10344 Ringane street 
+    Mamelodi east 
+    Pretoria
+            
+    Patrick Mahwayi
+    <a href="mailto:tshabzazs@gmail.com">tshabzazs@gmail.com</a>
+    083 763 5420
+    </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Barbershop</h3>
+        <pre>
+    V864 umlazi 
+    Msobho rd 
+    Durban 
+    4066
+            
+    Slindile Mbambo 
+    <a href="mailto:Slindilengbn61@gmail.com ">Slindilengbn61@gmail.com</a>
+    076 792 0304 
+        </pre>
+    </div>
+
+    <div id="business"
+    <div class="contact info" data-name="T & N Fresh Stop">
+        <h3>T & N Fresh Stop</h3>
+        <pre>
+    Tshelimnyama street
+    Pinetown
+    Kwa-Zulu-Natal
+    
+    Nkosingiphile Hlophe
+    <a href="mailto:nkosithecreator@gmail.com">nkosithecreator@gmail.com</a>
+    063 049 7716
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Barbershop</h3>
+        <pre>
+    V864 umlazi 
+    Msobho rd 
+    Durban 
+    4066
+            
+    Slindile Mbambo 
+    <a href="mailto:Slindilengbn61@gmail.com ">Slindilengbn61@gmail.com</a>
+    076 792 0304 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Thulile's vegetables">
+        <h3>Thulile's vegetables</h3>
+        <pre>
+    Impendle
+
+    Thulile Hlongwane
+    <a href="mailto:thulilehh@gmail.com">thulilehh@gmail.com</a>
+    060 746 9540
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="African Child institute pty ltd">
+        <h3>African Child institute pty ltd</h3>
+        <pre>
+    Polokwane
+            
+    Slindile Mbambo 
+    <a href="mailto:Slindilengbn61@gmail.com ">Slindilengbn61@gmail.com</a>
+    076 792 0304 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Barbershop</h3>
+        <pre>
+    Polokwane
+            
+    Samuel Maragankele Tshehla
+    <a href="mailto:acei.inst@yahoo.com">acei.inst@yahoo.com</a>
+    071 236 6241
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Manyazitha">
+        <h3>Manyazitha</h3>
+        <pre>
+    111145 Gomane location 
+    Impendle 
+    3227
+            
+    Sandile
+    <a href="mailto:Manyazitha@yahoo.com ">Manyazitha@yahoo.com</a>
+    076 792 0304 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Boratapelo tuck shop</h3>
+        <pre>
+    21 Tweele street
+            
+    Willam makgupya
+    <a href="mailto:Leratomakgupya@gmail.com">Leratomakgupya@gmail.com</a>
+    067 055 5811
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Mmss trading </h3>
+        <pre>
+    114 block 
+    G.Mojapelo Street
+    Soshanguve
+    0152
+            
+    Dolly Masubelele 
+    <a href="mailto:dollymasubelele@gmail.com">dollymasubelele@gmail.com</a>
+    072 532 3851
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="BLACK MPONGO TRADING">
+        <h3>BLACK MPONGO TRADING</h3>
+        <pre>
+    D457 ODLAMENI
+    SWAYIMANE
+    WARTBURG
+    KZN
+            
+    THOBANI WILLSON NDWANDWE
+    <a href="mailto:info.blackmpongo@gmail.com">info.blackmpongo@gmail.com</a>
+    076 792 0304 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="The passage ">
+        <h3>The passage</h3>
+        <pre>
+    Tembisa winnie Mandela 
+    Zone 8 
+            
+    Kray Gwangwa
+    <a href="mailto:Purplekray@gmail.com">Purplekray@gmail.com</a>
+    074 794 5682 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Monandi Fast Food">
+        <h3>Monandi Fast Food</h3>
+        <pre>
+    Informal settlement 
+    Marathon 
+    Germiston 
+    1401
+            
+    Slindile Mbambo 
+    <a href="mailto:sphe0066@gmail.com ">sphe0066@gmail.com</a>
+    081 862 1834
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Mahlomeka Food</h3>
+        <pre>
+    Langalakhr High School
+    Zazi Nxele 
+    <a href="mailto:sukile.trading@gmail.com">sukile.trading@gmail.com</a>
+    065 993 1091
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>A Study Bay</h3>
+        <pre>
+    10 Hilda Jane Raymond Mhlaba Street 
+    Bloemfontein 
+            
+    Thuto Setlogelo 
+    <a href="mailto:Slindilengbn61@gmail.com ">Slindilengbn61@gmail.com</a>
+    072 636 5941
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Moalusi House Student Accommodation">
+        <h3>Moalusi House Student Accommodation</h3>
+        <pre>
+    6400 Serata str 
+    Zone5 
+    Garankuwa
+            
+    Oscar Moalusi
+    <a href="mailto:moscarmo66@gmail.com">moscarmo66@gmail.com</a>
+    084 570 9015
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Thuto Spaza Shop">
+        <h3>Thuto Spaza Shop</h3>
+        <pre>
+    30215 Lerome East Lerome 
+            
+    Tshepo Morake
+    <a href="mailto:lindiwerakuba@gmail.com ">lindiwerakuba@gmail.com</a>
+    072 5620 999 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Nonkosi Tuck Shop (Meat 24)</h3>
+        <pre>
+    1295 A Matshaya Street
+    Soweto
+    Emdeni South
+    Gauteng Province
+            
+    Mdumiseni Christopher Xaba 
+    <a href="mailto:chrispiranaguarding@gmail.com">chrispiranaguarding@gmail.com</a>
+    076 792 0304 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Barbershop</h3>
+        <pre>
+    V864 umlazi 
+    Msobho rd 
+    Durban 
+    4066
+            
+    Slindile Mbambo 
+    <a href="mailto:Slindilengbn61@gmail.com ">Slindilengbn61@gmail.com</a>
+    076 792 0304 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Mafongosi T-Square spaza Shop </h3>
+        <pre>
+    24976 Granadilla street 
+    Protea Glen Ext 28 
+    Soweto 
+            
+    Turyamureeba Benson Drake 
+    <a href="mailto:turyamureeba84@gmail.com">turyamureeba84@gmail.com</a>
+    073 762 3284
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Tshanduko GTE Holdings </h3>
+        <pre>
+    1255 Tshiovhe Street
+    Tshiawelo
+    Soweto
+            
+    Nyambeni Phaswana
+    <a href="mailto:Nyambenip@outlook.com">Nyambenip@outlook.com</a>
+    061 475 5555
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Sis Pam's kitchen ">
+        <h3>Sis Pam's kitchen </h3>
+        <pre>
+    J301 Malibongwe boulevard
+    Zwezwe informal settlement
+    Dunoon
+    Cape-Town
+    8000
+            
+    Pamela Molefe 
+    <a href="mailto:Pamela.mpupu@gmail.com">Pamela.mpupu@gmail.com</a>
+    078 691 4004 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Barbershop">
+        <h3>Sphamandla jefrey Majubane</h3>
+        <pre>
+    Eshowe
+            
+    Sphamandla Jefrey Majubane
+    <a href="mailto:sjmajubane@gmail.com">sjmajubane@gmail.com</a>
+    082 048 4787
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Great Commission Back to God Interfaith Based ">
+        <h3>Great Commission Back to God Interfaith Based </h3>
+        <pre>
+    Dannhauser Municipality 
+            
+    Pastor Rich Mbuli 
+    <a href="mailto:commissionmin@gmail.com ">commissionmin@gmail.com</a>
+    082 401 1344
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Mama Dede Tuckshop">
+        <h3>Mama Dede Tuckshop</h3>
+        <pre>
+    1309 Tandanani street 
+    Emdeni Soweto 
+    Johannesburg 
+    Gauteng 
+            
+    Daisy Ntsimane 
+    <a href="mailto:Daisyntsimane@gmail.com">Daisyntsimane@gmail.com</a>
+    073 318 0356
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Tuckshop">
+        <h3>Tuckshop</h3>
+        <pre>
+    5 Candover Road 
+    Sydenham 
+    Durban 
+    Kwazulu Natal
+            
+    Nonkululeko Mseleku 
+    <a href="mailto:Chemvado@gmail.com">Chemvado@gmail.com</a>
+    O84 399 5992
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Siza Nkuli Fruit and veg">
+        <h3>Siza Nkuli Fruit and veg</h3>
+        <pre>
+    1318 Thohoyandou street 
+    Chiawelo 
+    Soweto 
+    1818 
+    Gauteng
+            
+    Sizakele Maseko
+    <a href="mailto:Sizakelemaseko01@gmail.com">Sizakelemaseko01@gmail.com</a>
+    071 969 2858
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="AMANGADI TRADITIONAL AUTHORITY ">
+        <h3>AMANGADI TRADITIONAL AUTHORITY </h3>
+        <pre>
+    V864 umlazi 
+    Msobho rd 
+    Durban 
+    4066
+            
+    Inkosi Usgcwelegcwele Ubhekizizwe Ngema
+    <a href="mailto:sgcwelegcwele@gma.com">sgcwelegcwele@gma.com</a>
+    068 433 0019 
+        </pre>
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Tshepo spaza shop">
+        <h3>Tshepo spaza shop</h3>
+        <pre>
+    Bushbuckridge in mpumalanga 
+    health centre street
+            
+    Tshepo mohlala
+    <a href="mailto:tshepomohlala86@gmail.com">tshepomohlala86@gmail.com</a>
+    076 242 6703
+        </pre>
+
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="Benanas tuckshop">
+        <h3>Benanas tuckshop</h3>
+        <pre>
+    1684 kingfisher str 
+    Vlakfontein  
+    Lenasia
+            
+    Anstscia Moloi
+    <a href="mailto:Anastaciamoloi1966@gmail.com ">Anastaciamoloi1966@gmail.com </a>
+    O73 417 5921
+        </pre>
+    </div>
+
+        
+    </div>
+    <div id="business"
+    <div class="contact info" data-name="SHY TRADING">
+        <h3>SHY TRADING</h3>
+        <pre>
+    4261 Macfadyen street 
+    Orlando east 
+    Soweto
+            
+    Anstscia Moloi
+    <a href="mailto:fundilehangani6@gmail.com">fundilehangani6@gmail.com</a>
+    072 635 1391
+        </pre>
+    </div>
+
+    <h3>SHY TRADING</h3>
+    <pre>
+    3393 Masemola Street 
+    Dobsonville 
+    SOWETO
+        
+    Simangele Xazi
+    <a href="mailto:fundilehangani6@gmail.com">fundilehangani6@gmail.com</a>
+    072 635 1391
+    </pre>
+</div>
